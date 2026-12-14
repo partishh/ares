@@ -3,6 +3,8 @@
 
 > **"Transforming scattered planetary observations into actionable exploration context."**
 
+**Live App:** https://ares-pi-ten.vercel.app
+
 ARES is an interactive Martian exploration and mission-planning decision-support platform designed to support astronauts and mission planners conducting Marswalk extravehicular activities (EVAs). It unifies multi-mission NASA scientific datasets into a single tactical mission control interface.
 
 ---
